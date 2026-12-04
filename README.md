@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/pener5577/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/pener5577/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
+
 # THE WORLD IN ONE IMAGE — Thursday 3 December 2026
 
 Entry for the make.fun bounty **"Sum up 3 December's world news in one image"**
@@ -37,15 +41,12 @@ Security's "Early Edition: December 3, 2026", SCMP's world desk and
 Business Standard's 3 Dec wire). Nothing is invented; casualty figures use
 the most conservative reported numbers ("at least 24").
 
-## Still needed before submission
+## Submission
 
-Per the bounty brief, a submission is a **public GitHub repository** (or
-source bundle) created after the contest opened, under an OSI-approved
-license (MIT included here), with this program as `main.py` in the root,
-**plus the AI coding-agent transcripts** of the building sessions uploaded
-with the submission. Entering requires a make.fun account bound to the
-owner's wallet — that step is the owner's, done separately with his
-confirmation. Nothing has been submitted yet.
+Submitted to the [make.fun bounty](https://make.fun/bounty/news-image-20261203)
+from this public repository (created after the contest opened, MIT license,
+`main.py` at the root), with the AI coding-agent transcripts uploaded with
+the submission on make.fun.
 
 ## License
 
