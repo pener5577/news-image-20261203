@@ -26,12 +26,23 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 
 # ---------------------------------------------------------------- fonts
-SERIF_BLACK = "/usr/share/fonts/truetype/noto/NotoSerif-Black.ttf"
-SERIF_BOLD = "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf"
-SERIF = "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf"
-SANS_BOLD = "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
-SANS_SEMI = "/usr/share/fonts/truetype/noto/NotoSans-SemiBold.ttf"
-SANS = "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"
+# Fonts are bundled next to this script so the program runs identically in
+# any environment; fall back to the system Noto fonts when the bundle is absent.
+_FONT_DIR = os.path.dirname(os.path.abspath(__file__))
+_SYS_DIR = "/usr/share/fonts/truetype/noto"
+
+
+def _font_path(name):
+    local = os.path.join(_FONT_DIR, name)
+    return local if os.path.isfile(local) else os.path.join(_SYS_DIR, name)
+
+
+SERIF_BLACK = _font_path("NotoSerif-Black.ttf")
+SERIF_BOLD = _font_path("NotoSerif-Bold.ttf")
+SERIF = _font_path("NotoSerif-Regular.ttf")
+SANS_BOLD = _font_path("NotoSans-Bold.ttf")
+SANS_SEMI = _font_path("NotoSans-SemiBold.ttf")
+SANS = _font_path("NotoSans-Regular.ttf")
 
 
 def F(path, size):
